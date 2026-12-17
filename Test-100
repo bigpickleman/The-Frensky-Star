@@ -1,0 +1,218 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <title>The Best of the Nest: 100 Essential Arthur Episodes</title>
+  <link rel="icon" href="https://i.imgur.com/WuU3jPf.png" type="image/png" sizes="16x16">
+  <style>
+    body {
+      background-color: red;
+      font-family: "Comic Sans MS", "Comic Sans", cursive;
+      color: black;
+    }
+
+    /* Styling for the episode countdown cards */
+    .episode-item {
+      margin-bottom: 18px;
+      padding: 8px;
+      border-bottom: 2px dashed black;
+    }
+
+    .episode-title {
+      font-size: 20px;
+      font-weight: bold;
+      margin: 0;
+    }
+
+    .episode-desc {
+      font-size: 15px;
+      margin-top: 4px;
+    }
+
+    /* Retro-styled drop-down button */
+    details {
+      margin-top: 20px;
+      margin-bottom: 20px;
+    }
+
+    summary {
+      display: inline-block;
+      background-color: #FFFF00; /* Retro bright yellow */
+      color: blue;
+      border: 3px outset #FFFFFF;
+      padding: 8px 16px;
+      font-size: 18px;
+      font-weight: bold;
+      cursor: pointer;
+      list-style: none; /* Hides the default tiny triangle */
+    }
+
+    summary:hover {
+      background-color: #00FFFF; /* Cyan hover like the Arthur logo shadow */
+      color: black;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP BANNER & NAVIGATION -->
+  <div class="row">
+    <div class="column">
+      <img src="https://i.imgur.com/nVcuKAi.gif" alt="Logo" style="width:72%">
+      <img src="https://i.imgur.com/Yqid7S3.png" alt="Frensky Star Camera Logo" style="width:15.424%"> 
+      <br>
+      <b>
+      <table border="0" width="1200px">
+        <tr>
+          <td><img width="25px" src="https://i.imgur.com/iOHPpPL.gif"/> <a href="index" name="home">HOME</a></td>
+          <td><img width="25px" src="https://i.imgur.com/iOHPpPL.gif"/> <a href="episode-reviews">EPISODE REVIEWS</a></td>
+          <td><img width="25px" src="https://i.imgur.com/iOHPpPL.gif"/> <a href="about">ABOUT</a></td>
+          <td><img width="25px" src="https://i.imgur.com/iOHPpPL.gif"/> <a href="Busters-World">BUSTER'S WORLD</a></td>
+          <td><img width="25px" src="https://i.imgur.com/iOHPpPL.gif"/> <a href="What-Arthur-Means-to-Me">WHAT ARTHUR MEANS TO ME</a></td>
+          <td><img width="25px" src="https://i.imgur.com/iOHPpPL.gif"/> <a href="Interviews">INTERVIEWS</a></td>
+        </tr>
+      </table>
+      </b>
+    </div>
+  </div>
+
+  <!-- TABLE FOR MENU BEGIN -->
+  <table border="2" width="300px">
+    <tr>
+      <td><img width="25px" src="https://i.imgur.com/iOHPpPL.gif"/> <a href="index" name="home">HOME</a></td>
+    </tr>
+    <tr>
+      <td><img width="25px" src="https://i.imgur.com/iOHPpPL.gif"/> <a href="episode-reviews">EPISODE REVIEWS</a></td>
+    </tr>
+    <tr>
+      <td><img width="25px" src="https://i.imgur.com/iOHPpPL.gif"/> <a href="about">ABOUT</a></td>
+    </tr>
+  </table>
+
+  <br>
+
+  <!-- YOUR NEW "BEST OF THE NEST" LOGO BANNER -->
+  <!-- Upload your generated logo image to Imgur and replace the src link below! -->
+  <div align="center">
+    <img src="https://i.imgur.com/bqTCBBX.png"" alt="The Best of the Nest: 100 Essential Arthur Episodes" style="max-width:800px; width:100%;">
+  </div>
+  <p>Since premiering in 1996, Arthur has stood the test of time—spanning more than 30 years and uniting generations, from the Gen X parents who watched with their Millennial kids to the Gen Alpha viewers discovering its deep catalog on the PBS Video app today. It isn't often that you see a show with the leverage to pull such a diverse set of viewers and make such a profound impact on people's lives, which is why contributors of the Frensky Star believe some of these episodes should be highlighted.
+<br>
+<br>However, this list is unlike many other top episodes lists you may have seen, first and foremost, because Arthur isn't just any ordinary show. A 10 or 25 episode list would not do a justice to 
+</p>
+
+  <hr>
+
+  <!-- ===================================== -->
+  <!-- VISIBLE BY DEFAULT: #100 - #90        -->
+  <!-- ===================================== -->
+  <div class="episode-list">
+    <h2>#100 – #90</h2>
+
+    <div class="episode-item">
+      <p class="episode-title">#100. No Acing Please (Season 13)</p>
+      <p class="episode-desc">Write your mini description of why this episode is essential here.</p>
+    </div>
+
+    <div class="episode-item">
+      <p class="episode-title">#99. Postcards From Buster (Season 8)</p>
+      <p class="episode-desc">Write your mini description here.</p>
+    </div>
+    <div class="episode-item">
+      <p class="episode-title">#98. Maria Speaks (Season 19)</p>
+      <p class="episode-desc">Write your mini description here.</p>
+    </div>
+
+    <div class="episode-item">
+      <p class="episode-title">#97. Arthur Goes Crosswire (Season 3)</p>
+      <p class="episode-desc">Write your mini description here.</p>
+    </div>
+
+    <div class="episode-item">
+      <p class="episode-title">#96. Sue Ellen Chickens Out (Season 8)</p>
+      <p class="episode-desc">Write your mini description here.</p>
+    </div>
+
+  <div class="episode-item">
+      <p class="episode-title">#95. Big Brother Binky (Season 11)</p>
+      <p class="episode-desc">Write your mini description of why this episode is essential here.</p>
+    </div>
+
+    <div class="episode-item">
+      <p class="episode-title">#94. Listen Up! (Season 25)</p>
+      <p class="episode-desc">Write your mini description here.</p>
+    </div>
+    <div class="episode-item">
+      <p class="episode-title">#93. World Girls (Season 10)</p>
+      <p class="episode-desc">Write your mini description here.</p>
+    </div>
+
+    <div class="episode-item">
+      <p class="episode-title">#92. Arthur's Birthday (Season 1)</p>
+      <p class="episode-desc">Write your mini description here.</p>
+    </div>
+
+    <div class="episode-item">
+      <p class="episode-title">#91. Arthur Goes to Camp (Season 1)</p>
+      <p class="episode-desc">Write your mini description here.</p>
+    </div>
+
+    <div class="episode-item">
+      <p class="episode-title">#90. Tipping the Scales (Season 7)</p>
+      <p class="episode-desc">Write your mini description here.</p>
+    </div>
+    <!-- Add #98 down to #90 using the same <div class="episode-item"> format -->
+
+  </div>
+
+  <!-- ===================================== -->
+  <!-- DROP DOWN BUTTON: #89 - #80           -->
+  <!-- ===================================== -->
+  <details>
+    <summary>▼ View #89 – #80 ▼</summary>
+    <br>
+    <div class="episode-item">
+      <p class="episode-title">#89. Episode Title Here (Season X)</p>
+      <p class="episode-desc">Mini description goes here.</p>
+    </div>
+    <div class="episode-item">
+      <p class="episode-title">#88. Episode Title Here (Season X)</p>
+      <p class="episode-desc">Mini description goes here.</p>
+    </div>
+    <!-- Add #87 down to #80 -->
+  </details>
+
+  <!-- ===================================== -->
+  <!-- DROP DOWN BUTTON: #79 - #70           -->
+  <!-- ===================================== -->
+  <details>
+    <summary>▼ View #79 – #70 ▼</summary>
+    <br>
+    <div class="episode-item">
+      <p class="episode-title">#79. Episode Title Here (Season X)</p>
+      <p class="episode-desc">Mini description goes here.</p>
+    </div>
+    <!-- Add #78 down to #70 -->
+  </details>
+
+  <!-- Copy and paste the <details> block above for:
+       #69 - #60
+       #59 - #50
+       #49 - #40
+       #39 - #30
+       #29 - #20
+       #19 - #10
+       #9  - #1
+  -->
+
+  <br><br>
+  Total Visits
+  <!-- hitwebcounter Code START -->
+  <a href="https://www.hitwebcounter.com" target="Total Visits">
+  <img src="https://hitwebcounter.com/counter/counter.php?page=7656672&style=0001&nbdigits=5&type=page&initCount=102" title="Total Website Hits" alt="Web Hits" border="0" /></a>
+
+</body>
+</html>
