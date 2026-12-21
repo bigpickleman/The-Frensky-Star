@@ -79,25 +79,12 @@
     </div>
   </div>
 
-  <!-- TABLE FOR MENU BEGIN -->
-  <table border="2" width="300px">
-    <tr>
-      <td><img width="25px" src="https://i.imgur.com/iOHPpPL.gif"/> <a href="index" name="home">HOME</a></td>
-    </tr>
-    <tr>
-      <td><img width="25px" src="https://i.imgur.com/iOHPpPL.gif"/> <a href="episode-reviews">EPISODE REVIEWS</a></td>
-    </tr>
-    <tr>
-      <td><img width="25px" src="https://i.imgur.com/iOHPpPL.gif"/> <a href="about">ABOUT</a></td>
-    </tr>
-  </table>
-
   <br>
 
   <!-- YOUR NEW "BEST OF THE NEST" LOGO BANNER -->
   <!-- Upload your generated logo image to Imgur and replace the src link below! -->
   <div align="center">
-    <img src="https://i.imgur.com/bqTCBBX.png"" alt="The Best of the Nest: 100 Essential Arthur Episodes" style="max-width:800px; width:100%;">
+    <img src="https://i.imgur.com/cv5SFl3.png"" alt="The Best of the Nest: 100 Essential Arthur Episodes" style="max-width:800px; width:100%;">
   </div>
   <p>Since premiering in 1996, Arthur has stood the test of time—spanning more than 30 years and uniting generations, from the Gen X parents who watched with their Millennial kids to the Gen Alpha viewers discovering its deep catalog on the PBS Video app today. It isn't often that you see a show with the leverage to pull such a diverse set of viewers and make such a profound impact on people's lives, which is why contributors of the Frensky Star believe some of these episodes should be highlighted.
 <br>
@@ -207,6 +194,21 @@
        #19 - #10
        #9  - #1
   -->
+<section class="comments-section" aria-label="Comments">
+  <h2>Comments</h2>
+
+  <form id="comment-form" action="/api/comments" method="POST">
+    <label for="author">Name</label>
+    <input id="author" name="author" type="text" required>
+
+    <label for="body">Comment</label>
+    <textarea id="body" name="body" rows="4" required></textarea>
+
+    <button type="submit">Post Comment</button>
+  </form>
+
+  <div id="comments-list"></div>
+</section>
 
   <br><br>
   Total Visits
@@ -216,3 +218,19 @@
 
 </body>
 </html>
+
+ <!-- TABLE FOR MENU BEGIN -->
+  <table border="2" width="300px">
+    <tr>
+      <td><img width="25px" src="https://i.imgur.com/iOHPpPL.gif"/> <a href="index" name="home">HOME</a></td>
+    </tr>
+    <tr>
+      <td><img width="25px" src="https://i.imgur.com/iOHPpPL.gif"/> <a href="episode-reviews">EPISODE REVIEWS</a></td>
+    </tr>
+    <tr>
+      <td><img width="25px" src="https://i.imgur.com/iOHPpPL.gif"/> <a href="about">ABOUT</a></td>
+    </tr>
+  </table>
+
+  <br>
+
